@@ -1,284 +1,338 @@
-// 📁 src/config/siteConfig.ts - LE LOKAL PAU
+// 📁 src/config/siteConfig.ts - S CLUB 81 LOMBERS
 export const siteConfig = {
-  clubName: "Le Lokal",
-  city: "Pau",
-  positioning: "Complexe libertin 3 en 1 • Sauna + Cinéma + Sex-shop • 250 m² au cœur de Pau",
+  clubName: "S Club 81",
+  city: "Lombers - Albi/Castres",
+  positioning: "2 Salles • 2 Ambiances • 900 m² • Entrée GRATUITE permanente couples & dames",
   accentMode: "dark" as "dark" | "light",
 
   tone: {
     keywords: [
-      "tolérant",
-      "propre",
       "convivial",
-      "accueillant",
-      "authentique",
       "respectueux",
-      "chaleureux"
+      "accueillant",
+      "glamour",
+      "festif",
+      "débutants bienvenus",
+      "liberté"
     ],
     promise:
-      "Le Lokal est un complexe unique à Pau qui réunit un sex-shop, un cinéma permanent et un sauna-balnéo de 250 m² dans un cadre authentique où la pierre apparente est superbement mise en valeur. Un lieu tolérant envers toutes les sexualités où règne la propreté et la convivialité.",
+      "Le S Club est plus qu'un club libertin. Ce lieu réservé à un public averti vous propose dans une ambiance musicale et chaleureuse de nombreux espaces ludiques et conviviaux. 900 m² répartis en 2 espaces distincts : une discothèque de 450 m² et un espace balnéo de 350 m². Convivialité, respect de chacun et hygiène sont les maîtres-mots qui règnent au S Club. Entrée GRATUITE permanente pour les dames, couples et travestis !",
   },
 
   hero: {
-    title: "Bienvenue au Lokal",
-    subtitle: "Complexe Libertin à Pau",
-    tagline: "\"3 en 1 : Sex-shop • Cinéma • Sauna de 250 m²\"",
-    description: "Le seul complexe complet de Pau alliant shopping coquin, cinéma pour adultes et espace balnéo",
-    cta: "Découvrir Le Lokal"
+    title: "Bienvenue au S Club 81",
+    subtitle: "Le club libertin de Midi-Pyrénées",
+    tagline: "\"Liberté • Respect • Consentement\"",
+    description: "900 m² : 2 salles, 2 ambiances • Entrée GRATUITE permanente pour dames, couples et travestis",
+    cta: "Découvrir le S Club"
   },
 
   audience: {
-    primary: "Toutes tendances",
-    secondary: "Couples et hommes seuls",
-    tertiary: "Clientèle masculine les mercredi et dimanche",
-    philosophy: "Au Lokal, toutes les sexualités se croisent dans le respect et la tolérance. Que vous soyez en couple, homme seul, gay, bi, hétéro ou curious, vous êtes les bienvenus dans notre espace convivial et propre. Une atmosphère chaleureuse où chacun peut s'exprimer librement."
+    primary: "Couples et dames",
+    secondary: "Débutants et confirmés",
+    tertiary: "Hommes seuls acceptés (ratio strict)",
+    philosophy: "Le S Club accueille aussi bien des libertins confirmés que des libertins débutants. Convivialité, respect de chacun et hygiène sont les maîtres-mots de notre ambiance unique. Toutes les sexualités sont les bienvenues dans un cadre glamour et festif. Notre devise : Liberté, Respect, Consentement."
   },
 
   spaces: [
     {
-      title: "Grand Hammam",
-      emoji: "💨",
-      description: "Capacité 25 personnes à 43°C",
-      details: "Hammam spacieux avec diffuseur d'huiles essentielles aromatiques pour une expérience luxueuse et relaxante"
+      title: "Espace Discothèque",
+      emoji: "💃",
+      description: "450 m² de piste et ambiance festive",
+      details: "Grande piste de danse, cage avec miroirs, barres pole dance, coins câlins ouverts et fermés, nombreuses cabines"
     },
     {
-      title: "Sauna Sec",
-      emoji: "🔥",
-      description: "Accueille jusqu'à 10 personnes",
-      details: "Sauna traditionnel à chaleur sèche pour des moments de détente intense entre amis"
+      title: "Espace Balnéo",
+      emoji: "💦",
+      description: "350 m² spa et détente",
+      details: "3 spas dernière génération, sauna infrarouge unique, grande piscine extérieure chauffée, douches à l'italienne"
     },
     {
-      title: "Piscine à Bulles & Jacuzzi",
+      title: "3 Spas Dernière Génération",
       emoji: "🌊",
-      description: "10 000 litres d'eau",
-      details: "Grande piscine avec jacuzzi intégré et pédiluve pour une hygiène optimale"
+      description: "Bains bouillonnants relaxants",
+      details: "Trois jacuzzis modernes pour des moments de détente et de complicité dans une ambiance zen"
     },
     {
-      title: "10 Cabines Climatisées",
+      title: "Sauna Infrarouge",
+      emoji: "🔥",
+      description: "Technologie unique",
+      details: "Sauna infrarouge unique dans la région pour une expérience de chaleur douce et pénétrante"
+    },
+    {
+      title: "Grande Piscine Chauffée",
+      emoji: "🏊",
+      description: "Piscine extérieure",
+      details: "Grande piscine chauffée en extérieur pour profiter de moments aquatiques sensuels"
+    },
+    {
+      title: "Immense Salle BDSM",
+      emoji: "⛓️",
+      description: "Espace hard dédié",
+      details: "Immense salle dédiée aux pratiques BDSM avec fauteuil Tantra très apprécié et équipements SM"
+    },
+    {
+      title: "Nombreuses Cabines",
       emoji: "🚪",
-      description: "Confortablement équipées",
-      details: "Cabines privées climatisées pour plus d'intimité avec gel et préservatifs à disposition"
+      description: "Ouvertes et fermées",
+      details: "Multiples cabines ouvertes ou fermées, cabines pluralité, toutes équipées avec papier, spray, préservatifs et gel"
     },
     {
-      title: "Zone Cruising",
+      title: "Glory Hole & Labyrinthe",
       emoji: "🔒",
-      description: "Espace de rencontres",
-      details: "Zone dédiée aux rencontres spontanées dans un environnement propre et respectueux"
+      description: "Espaces mystérieux",
+      details: "Glory hole classique + glory hole féminin et labyrinthe sombre pour des jeux anonymes"
     },
     {
-      title: "Sex-shop",
-      emoji: "🛍️",
-      description: "Shopping coquin",
-      details: "Boutique glamour et ludique avec produits sexy dans une atmosphère de confiance"
+      title: "2 Salles Vidéo X",
+      emoji: "📺",
+      description: "Projection continue",
+      details: "Deux espaces vidéo pour se détendre visuellement et s'inspirer"
     },
     {
-      title: "Cinéma Permanent",
-      emoji: "🎬",
-      description: "Films pour adultes",
-      details: "Salle de projection permanente pour des moments de détente visuelle"
+      title: "Cage & Pole Dance",
+      emoji: "🎭",
+      description: "Exhibitionnisme chic",
+      details: "Cage avec miroirs et barres de pole dance pour se mettre en scène et s'exhiber"
     },
     {
-      title: "Bar",
-      emoji: "🥤",
-      description: "Boissons sans alcool",
-      details: "Espace convivial pour se rafraîchir et faire connaissance"
+      title: "Bar Licence 4",
+      emoji: "🍸",
+      description: "Bar avec alcool",
+      details: "Bar complet avec licence d'alcool pour accompagner votre soirée"
     },
     {
-      title: "Fumoir",
-      emoji: "💨",
-      description: "Espace fumeurs",
-      details: "Zone dédiée aux amateurs de tabac"
+      title: "Terrasse & Jardin",
+      emoji: "🌳",
+      description: "Espace extérieur arboré",
+      details: "Terrasse extérieure couverte avec jardin arboré pour prendre l'air"
     }
   ],
 
   values: [
-    { text: "Complexe 3 en 1", icon: "🏪" },
-    { text: "250 m² balnéo", icon: "🏢" },
-    { text: "Propreté reconnue", icon: "✨" },
-    { text: "Toutes tendances", icon: "🌈" },
-    { text: "Tarif unique 18€", icon: "💰" }
+    { text: "Entrée GRATUITE", icon: "🎁" },
+    { text: "900 m²", icon: "🏢" },
+    { text: "Ouvert 7j/7", icon: "📅" },
+    { text: "2 ambiances", icon: "🎭" },
+    { text: "Débutants bienvenus", icon: "👋" }
   ],
 
   dressCode: {
-    ladies: "Tenue libre - Serviette fournie à l'entrée",
-    gentlemen: "Tenue libre - Serviette fournie à l'entrée",
-    spirit: "Au Lokal, l'ambiance est décontractée et tolérante. Venez comme vous êtes, une serviette vous sera fournie. L'essentiel est le respect mutuel."
+    ladies: "Tenue sexy conseillée • Robe ou jupe sexy/libertine OBLIGATOIRE • PANTALONS EXCLUS",
+    gentlemen: "Pantalon en toile ou jeans • Polo ou chemise OBLIGATOIRE • SHORTS INTERDITS",
+    spirit: "Courtoisie et respect sont essentiels pour garantir une ambiance agréable. Une hygiène personnelle soignée assure une expérience agréable pour tous. La direction se réserve le droit d'entrée et peut exclure toute personne au comportement inadapté."
   },
 
-  weeklySchedule: [
-    {
-      day: "Lundi",
-      hours: "13h - 20h",
-      orientation: "Toutes tendances",
-      theme: "Mixte et convivial",
-      description: "Ouvert à tous dans une ambiance chaleureuse"
-    },
-    {
-      day: "Mardi",
-      hours: "13h - 20h",
-      orientation: "Toutes tendances",
-      theme: "Mixte et convivial",
-      description: "Accueil de toutes les sexualités"
-    },
-    {
-      day: "Mercredi",
-      hours: "13h - 20h",
-      orientation: "100% Masculin",
-      theme: "Journée gay",
-      description: "Réservé à la clientèle masculine"
-    },
-    {
-      day: "Jeudi",
-      hours: "13h - 00h",
-      orientation: "Toutes tendances",
-      theme: "Soirée prolongée mixte",
-      description: "Ouverture jusqu'à minuit pour profiter plus longtemps"
-    },
-    {
-      day: "Vendredi",
-      hours: "13h - 02h",
-      orientation: "Toutes tendances",
-      theme: "Week-end commence !",
-      description: "Ouverture jusqu'à 2h du matin pour lancer le week-end"
-    },
-    {
-      day: "Samedi",
-      hours: "13h - 02h",
-      orientation: "Toutes tendances",
-      theme: "Grande soirée mixte",
-      description: "La soirée phare de la semaine jusqu'à 2h"
-    },
-    {
-      day: "Dimanche",
-      hours: "13h - 20h",
-      orientation: "100% Masculin",
-      theme: "Après-midi gay",
-      description: "Réservé à la clientèle masculine"
-    }
-  ],
+  twoSpaces: {
+    title: "2 Salles • 2 Ambiances",
+    description: "Le S Club se distingue par son concept unique de deux espaces totalement différents mais complémentaires. Passez de l'ambiance festive de la discothèque à la détente zen du spa en quelques pas !",
+    spaces: [
+      {
+        name: "Espace Discothèque",
+        icon: "💃",
+        surface: "450 m²",
+        description: "Piste de danse, cage, pole dance, coins câlins, cabines, glory holes, salles vidéo, billard"
+      },
+      {
+        name: "Espace Balnéo",
+        icon: "💦",
+        surface: "350 m²",
+        description: "3 spas, sauna infrarouge, grande piscine chauffée, douches à l'italienne dans une ambiance zen"
+      }
+    ]
+  },
+
+  freeEntry: {
+    title: "Entrée GRATUITE Permanente",
+    description: "Le S Club est le SEUL club libertin en France à proposer une entrée gratuite PERMANENTE pour les dames, les couples et les travestis, y compris le samedi soir ! Cette politique unique garantit une excellente fréquentation féminine et une ambiance équilibrée.",
+    conditions: [
+      {
+        category: "Dames seules",
+        price: "GRATUIT",
+        note: "En permanence (1 conso obligatoire)"
+      },
+      {
+        category: "Couples",
+        price: "GRATUIT",
+        note: "En permanence même samedi soir ! (1 conso/pers obligatoire)"
+      },
+      {
+        category: "Travestis",
+        price: "GRATUIT",
+        note: "En permanence (1 conso obligatoire)"
+      },
+      {
+        category: "Hommes seuls",
+        price: "Acceptés",
+        note: "Si élégants et respectueux des valeurs libertines (ratio strict)"
+      }
+    ]
+  },
 
   events: [
     {
-      title: "Soirées Toutes Tendances",
-      schedule: "Lundi, Mardi, Jeudi, Vendredi, Samedi",
-      description: "Ouvert à tous : couples, hommes, femmes, toutes orientations",
-      atmosphere: "Ambiance mixte où toutes les sexualités se croisent dans le respect et la tolérance"
+      title: "Vendredi - Soirée Débutants",
+      schedule: "Vendredi 21h - 03h/04h",
+      description: "Soirée spécialement dédiée aux libertins débutants",
+      atmosphere: "Soirée conseillée dès 20h pour s'initier en douceur au libertinage dans une ambiance bienveillante et conviviale"
     },
     {
-      title: "Journées 100% Masculines",
-      schedule: "Mercredi & Dimanche 13h-20h",
-      description: "Réservé à la clientèle masculine gay et bi",
-      atmosphere: "Espace dédié aux hommes dans une ambiance conviviale et respectueuse"
+      title: "Samedi - Soirée Confirmés",
+      schedule: "Samedi 21h - 04h/05h",
+      description: "Soirée à thème pour libertins confirmés",
+      atmosphere: "Grande soirée festive avec buffet dînatoire de 20h à 22h et ambiance déchaînée jusqu'au petit matin"
     },
     {
-      title: "Week-ends Prolongés",
-      schedule: "Vendredi & Samedi jusqu'à 2h",
-      description: "Ouverture étendue pour profiter pleinement",
-      atmosphere: "Les grandes soirées du Lokal avec ambiance festive jusqu'au bout de la nuit"
+      title: "Jeudi - Soirée Mixte",
+      schedule: "Jeudi 21h - 02h",
+      description: "Soirée Glory Hole et mixte",
+      atmosphere: "Ambiance décontractée pour se lâcher en milieu de semaine"
     },
     {
-      title: "Complexe Complet",
-      schedule: "Tous les jours d'ouverture",
-      description: "Accès au sex-shop, cinéma et sauna",
-      atmosphere: "Trois expériences en un seul lieu pour une visite complète"
+      title: "Après-midis 7j/7",
+      schedule: "Lun-Sam 14h-18h / Dim 15h-19h",
+      description: "Ouvert tous les après-midis",
+      atmosphere: "Ambiance balnéothérapie, sauna et piscine pour se détendre en journée dans les 2 espaces"
     }
   ],
 
   pricing: {
     standard: [
-      { label: "Homme seul", price: "18€", note: "Tarif unique" },
-      { label: "Couple", price: "18€", note: "Pour deux personnes" }
+      { label: "Dames seules", price: "GRATUIT", note: "En permanence (1 conso obligatoire)" },
+      { label: "Couples", price: "GRATUIT", note: "Même samedi ! (1 conso/pers obligatoire)" },
+      { label: "Travestis", price: "GRATUIT", note: "En permanence (1 conso obligatoire)" },
+      { label: "Hommes seuls", price: "Variable", note: "Si élégants et respectueux (ratio strict)" }
     ],
-    includes: "Accès complet au sauna-balnéo 250 m² • Serviette fournie • Gel et préservatifs • Vestiaires sécurisés • Bar (boissons sans alcool)"
+    includes: "Accès aux 2 espaces (discothèque 450m² + balnéo 350m²) • Buffet dînatoire week-end 20h-22h • Toutes cabines équipées (préservatifs, gel, spray) • Parking immense • Camping-cars acceptés"
   },
 
   contact: {
     address: {
-      street: "3 rue Duboué",
-      city: "64000 Pau",
-      region: "Pyrénées-Atlantiques",
-      access: "Centre-ville de Pau"
+      street: "Plaine du Bois Long, RD 612",
+      city: "81120 Lombers",
+      region: "Tarn - Midi-Pyrénées",
+      access: "À 15 km d'Albi, 3 km de Réalmont"
     },
-    phone: "05 59 84 69 85",
-    email: "contact@le-lokal.fr",
-    website: "www.le-lokal.fr",
+    phone: "07 69 72 95 37",
+    email: "philippenotario@yahoo.fr",
+    website: "www.sclub81.fr",
     hours: [
-      { day: "Lundi - Mardi", time: "13h - 20h (Toutes tendances)" },
-      { day: "Mercredi", time: "13h - 20h (100% Masculin)" },
-      { day: "Jeudi", time: "13h - 00h (Toutes tendances)" },
-      { day: "Vendredi - Samedi", time: "13h - 02h (Toutes tendances)" },
-      { day: "Dimanche", time: "13h - 20h (100% Masculin)" }
+      { day: "Lundi - Samedi", time: "14h - 18h (Après-midi)" },
+      { day: "Dimanche", time: "15h - 19h (Après-midi)" },
+      { day: "Jeudi soir", time: "21h - 02h (Glory Hole/Mixte)" },
+      { day: "Vendredi soir", time: "21h - 03h/04h (Débutants)" },
+      { day: "Samedi soir", time: "21h - 04h/05h (Confirmés - Thème)" }
     ],
-    parking: "Centre-ville de Pau"
+    parking: "Parking privé immense • Accès camping-caristes • Arrêt de bus à 50m"
   },
 
   highlights: [
-    "Complexe unique 3 en 1 à Pau",
-    "Sex-shop glamour et ludique",
-    "Cinéma permanent pour adultes",
-    "Sauna-balnéo de 250 m²",
-    "Grand hammam 25 personnes avec huiles essentielles",
-    "Sauna sec capacité 10 personnes",
-    "Piscine à bulles 10 000 litres + jacuzzi",
-    "Pédiluve pour hygiène optimale",
-    "10 cabines climatisées confortables",
-    "Zone cruising dédiée",
-    "Vestiaires séparés (idéal couples)",
-    "Pierre apparente mise en valeur",
-    "Propreté irréprochable reconnue",
-    "Accueil chaleureux du patron",
-    "Tolérance envers toutes sexualités",
-    "Tarif unique 18€ sans discrimination",
-    "Bar avec boissons sans alcool",
-    "Fumoir à disposition",
-    "Gel et préservatifs partout",
-    "Ambiance conviviale et respectueuse"
+    "ENTRÉE GRATUITE PERMANENTE dames, couples, travestis (UNIQUE EN FRANCE !)",
+    "900 m² répartis en 2 espaces distincts",
+    "Espace Discothèque 450 m²",
+    "Espace Balnéo 350 m²",
+    "Ouvert 7 jours sur 7",
+    "3 spas dernière génération",
+    "Sauna infrarouge unique",
+    "Grande piscine extérieure chauffée",
+    "Immense salle BDSM",
+    "Fauteuil Tantra très apprécié",
+    "Bar avec licence d'alcool",
+    "Grande piste de danse",
+    "Cage avec miroirs",
+    "Barres de pole dance",
+    "Nombreuses cabines ouvertes/fermées",
+    "Cabines pluralité",
+    "Glory hole + glory hole féminin",
+    "Labyrinthe sombre",
+    "2 salles vidéo X",
+    "Billard",
+    "Salons détente",
+    "Terrasse extérieure avec jardin arboré",
+    "Buffet dînatoire week-end (20h-22h)",
+    "Toutes cabines équipées (préservatifs, gel, spray)",
+    "Douches à l'italienne",
+    "Vestiaires sécurisés",
+    "Fumoir intérieur",
+    "Parking immense",
+    "Camping-cars acceptés",
+    "Arrêt de bus à 50m",
+    "Espaces VIP réservables",
+    "Libertins débutants bienvenus",
+    "Soirée vendredi dédiée débutants",
+    "Ratio strict 1 homme/3 couples",
+    "Toutes sexualités bienvenues",
+    "Convivialité et respect",
+    "Hygiène irréprochable",
+    "Accueil chaleureux de Philippe",
+    "Meilleure note région Midi-Pyrénées"
   ],
 
   features: [
-    "Hammam 43°C (25 pers.)",
-    "Sauna sec (10 pers.)",
-    "Piscine 10 000L + jacuzzi",
-    "Pédiluve",
-    "10 cabines climatisées",
-    "Zone cruising",
-    "Sex-shop",
-    "Cinéma permanent",
-    "Bar (sans alcool)",
-    "Fumoir",
-    "Vestiaires séparés",
-    "Pierre apparente"
+    "Disco 450m²",
+    "Balnéo 350m²",
+    "3 Spas",
+    "Sauna infrarouge",
+    "Piscine chauffée",
+    "Salle BDSM",
+    "Fauteuil Tantra",
+    "Cage & miroirs",
+    "Pole dance",
+    "Cabines multiples",
+    "Glory holes",
+    "Labyrinthe",
+    "2 salles vidéo X",
+    "Billard",
+    "Bar licence 4",
+    "Terrasse jardin",
+    "Buffet week-end",
+    "Parking immense"
   ],
 
-  complex3in1: {
-    title: "Un complexe unique à Pau",
-    description: "Le Lokal est le seul établissement de Pau à proposer trois expériences en un seul lieu : un sex-shop glamour pour vos achats coquins, un cinéma permanent pour adultes, et un sauna-balnéo de 250 m² superbement aménagé. Une révolution dans le shopping et le divertissement coquin palois !",
-    spaces: [
+  rules: {
+    title: "Nos Règles pour une Ambiance Parfaite",
+    description: "Le respect mutuel et la courtoisie sont essentiels au S Club. Voici nos règles pour garantir une expérience agréable à tous.",
+    rules: [
       {
-        name: "Sex-shop",
-        icon: "🛍️",
-        description: "Boutique sexy, glamour et ludique dans une atmosphère de confiance"
+        icon: "🙏",
+        title: "Respect & Consentement",
+        description: "Le respect de chacun et le consentement sont sacrés. Tout comportement inadapté entraînera une exclusion."
       },
       {
-        name: "Cinéma",
-        icon: "🎬",
-        description: "Projection permanente de films pour adultes"
+        icon: "🧼",
+        title: "Hygiène Impeccable",
+        description: "Une hygiène personnelle soignée est exigée pour assurer une expérience agréable à tous."
       },
       {
-        name: "Sauna-Balnéo",
-        icon: "💦",
-        description: "250 m² d'espaces bien-être et de rencontres"
+        icon: "👥",
+        title: "Ratio Strict",
+        description: "Un homme seul maximum pour trois couples présents afin de garantir une ambiance équilibrée."
+      },
+      {
+        icon: "📵",
+        title: "Pas de Portable",
+        description: "Les portables sont strictement interdits à l'intérieur de l'établissement en soirée."
+      },
+      {
+        icon: "👔",
+        title: "Dress Code",
+        description: "Dames : robe/jupe sexy (pantalons exclus). Messieurs : pantalon + polo/chemise (shorts interdits)."
+      },
+      {
+        icon: "👋",
+        title: "Débutants Bienvenus",
+        description: "Contrairement à d'autres clubs, nous accueillons et accompagnons les débutants avec bienveillance."
       }
     ]
   },
 
   strategy: {
     goal:
-      "Mettre en avant le concept unique du complexe 3 en 1 (sex-shop + cinéma + sauna), les 250 m² de balnéo avec grand hammam et piscine, la programmation mixte/masculine, la propreté reconnue et le tarif unique égalitaire de 18€.",
+      "Mettre en avant le concept unique de l'entrée GRATUITE permanente (unique en France), les 2 espaces distincts (disco 450m² + balnéo 350m²), l'accueil des débutants, et la philosophie Liberté-Respect-Consentement.",
     explanation:
-      "Une présentation qui valorise l'unicité du concept tout-en-un, la tolérance envers toutes les sexualités, la qualité des installations (hammam 25 pers., piscine 10 000L) et l'accueil chaleureux dans un cadre authentique avec pierres apparentes.",
+      "Une présentation qui valorise l'exceptionnelle gratuité permanente, le format 2-en-1 avec deux ambiances totalement différentes, la surface généreuse de 900m², les équipements uniques (sauna infrarouge, 3 spas, fauteuil Tantra), et l'esprit accueillant notamment pour les débutants.",
   },
 
   disclaimer:
-    "Maquette illustrative non contractuelle, destinée à présenter une version moderne du site du Lokal.",
+    "Maquette illustrative non contractuelle, destinée à présenter une version moderne du site du S Club 81.",
 };
