@@ -1,338 +1,281 @@
-// 📁 src/config/siteConfig.ts - S CLUB 81 LOMBERS
+// 📁 src/config/siteConfig.ts - L'OMERTA CLUB CAP D'AGDE
 export const siteConfig = {
-  clubName: "S Club 81",
-  city: "Lombers - Albi/Castres",
-  positioning: "2 Salles • 2 Ambiances • 900 m² • Entrée GRATUITE permanente couples & dames",
+  clubName: "L'Omerta Club",
+  city: "Cap d'Agde",
+  positioning: "Bar Lounge & Club Libertin • La loi du silence • Ambiance élégante",
   accentMode: "dark" as "dark" | "light",
 
   tone: {
     keywords: [
-      "convivial",
-      "respectueux",
-      "accueillant",
-      "glamour",
+      "élégant",
+      "discret",
+      "classe",
+      "lounge",
       "festif",
-      "débutants bienvenus",
-      "liberté"
+      "sans prise de tête",
+      "sensuel"
     ],
     promise:
-      "Le S Club est plus qu'un club libertin. Ce lieu réservé à un public averti vous propose dans une ambiance musicale et chaleureuse de nombreux espaces ludiques et conviviaux. 900 m² répartis en 2 espaces distincts : une discothèque de 450 m² et un espace balnéo de 350 m². Convivialité, respect de chacun et hygiène sont les maîtres-mots qui règnent au S Club. Entrée GRATUITE permanente pour les dames, couples et travestis !",
+      "À mi-chemin entre le bar lounge et le club libertin, L'Omerta offre un cadre élégant et tamisé, judicieusement éclairé et entièrement climatisé. Un lieu où il suffit de quelques couples enthousiastes pour que l'atmosphère devienne très sensuelle. Pour respecter la loi du silence, tout ce qui se passe à L'Omerta reste à L'Omerta. Discrétion, respect et savoir-vivre libertin sont les maîtres-mots.",
   },
 
   hero: {
-    title: "Bienvenue au S Club 81",
-    subtitle: "Le club libertin de Midi-Pyrénées",
-    tagline: "\"Liberté • Respect • Consentement\"",
-    description: "900 m² : 2 salles, 2 ambiances • Entrée GRATUITE permanente pour dames, couples et travestis",
-    cta: "Découvrir le S Club"
+    title: "L'Omerta Club",
+    subtitle: "Bar Lounge & Club Libertin au Cap d'Agde",
+    tagline: "\"La loi du silence - Ce qui se passe ici reste ici\"",
+    description: "Ambiance lounge élégante • Cadre tamisé • Respect et discrétion absolus",
+    cta: "Découvrir L'Omerta"
   },
 
   audience: {
-    primary: "Couples et dames",
-    secondary: "Débutants et confirmés",
-    tertiary: "Hommes seuls acceptés (ratio strict)",
-    philosophy: "Le S Club accueille aussi bien des libertins confirmés que des libertins débutants. Convivialité, respect de chacun et hygiène sont les maîtres-mots de notre ambiance unique. Toutes les sexualités sont les bienvenues dans un cadre glamour et festif. Notre devise : Liberté, Respect, Consentement."
+    primary: "Couples",
+    secondary: "Femmes et hommes seuls",
+    tertiary: "Public branché sans prise de tête",
+    philosophy: "L'Omerta accueille couples, femmes seules et hommes seuls (sélection à l'entrée). Une ambiance lounge et classe, sans prise de tête ni jugement, où le respect et le savoir-vivre libertin sont essentiels. Un lieu pour être soi-même en toute discrétion, où la loi du silence garantit que tout ce qui s'y passe reste confidentiel."
   },
 
   spaces: [
     {
-      title: "Espace Discothèque",
-      emoji: "💃",
-      description: "450 m² de piste et ambiance festive",
-      details: "Grande piste de danse, cage avec miroirs, barres pole dance, coins câlins ouverts et fermés, nombreuses cabines"
-    },
-    {
-      title: "Espace Balnéo",
-      emoji: "💦",
-      description: "350 m² spa et détente",
-      details: "3 spas dernière génération, sauna infrarouge unique, grande piscine extérieure chauffée, douches à l'italienne"
-    },
-    {
-      title: "3 Spas Dernière Génération",
-      emoji: "🌊",
-      description: "Bains bouillonnants relaxants",
-      details: "Trois jacuzzis modernes pour des moments de détente et de complicité dans une ambiance zen"
-    },
-    {
-      title: "Sauna Infrarouge",
-      emoji: "🔥",
-      description: "Technologie unique",
-      details: "Sauna infrarouge unique dans la région pour une expérience de chaleur douce et pénétrante"
-    },
-    {
-      title: "Grande Piscine Chauffée",
-      emoji: "🏊",
-      description: "Piscine extérieure",
-      details: "Grande piscine chauffée en extérieur pour profiter de moments aquatiques sensuels"
-    },
-    {
-      title: "Immense Salle BDSM",
-      emoji: "⛓️",
-      description: "Espace hard dédié",
-      details: "Immense salle dédiée aux pratiques BDSM avec fauteuil Tantra très apprécié et équipements SM"
-    },
-    {
-      title: "Nombreuses Cabines",
-      emoji: "🚪",
-      description: "Ouvertes et fermées",
-      details: "Multiples cabines ouvertes ou fermées, cabines pluralité, toutes équipées avec papier, spray, préservatifs et gel"
-    },
-    {
-      title: "Glory Hole & Labyrinthe",
-      emoji: "🔒",
-      description: "Espaces mystérieux",
-      details: "Glory hole classique + glory hole féminin et labyrinthe sombre pour des jeux anonymes"
-    },
-    {
-      title: "2 Salles Vidéo X",
-      emoji: "📺",
-      description: "Projection continue",
-      details: "Deux espaces vidéo pour se détendre visuellement et s'inspirer"
-    },
-    {
-      title: "Cage & Pole Dance",
-      emoji: "🎭",
-      description: "Exhibitionnisme chic",
-      details: "Cage avec miroirs et barres de pole dance pour se mettre en scène et s'exhiber"
-    },
-    {
-      title: "Bar Licence 4",
+      title: "Bar Lounge",
       emoji: "🍸",
-      description: "Bar avec alcool",
-      details: "Bar complet avec licence d'alcool pour accompagner votre soirée"
+      description: "Au cœur du club",
+      details: "Bar central avec ambiance lounge élégante, éclairage tamisé et atmosphère feutrée. Bar aux prix doux toute la nuit."
     },
     {
-      title: "Terrasse & Jardin",
-      emoji: "🌳",
-      description: "Espace extérieur arboré",
-      details: "Terrasse extérieure couverte avec jardin arboré pour prendre l'air"
+      title: "Piste de Danse",
+      emoji: "💃",
+      description: "Espace sympathique et convivial",
+      details: "Piste de danse avec DJ résident diffusant une musique festive : hip-hop, RnB, latino, reggaeton, électro"
+    },
+    {
+      title: "Barre de Pole Dance",
+      emoji: "🎭",
+      description: "Pour les shows sensuels",
+      details: "Barre sur le bar pour des performances et shows qui enflamment l'atmosphère"
+    },
+    {
+      title: "Coin Câlin",
+      emoji: "💋",
+      description: "Espace intime",
+      details: "Lit de 4 personnes (capacité 8) dans un espace confortable, safe et sans jugement"
+    },
+    {
+      title: "Climatisation",
+      emoji: "❄️",
+      description: "Confort optimal",
+      details: "Club entièrement climatisé pour votre confort, même en plein été méditerranéen"
+    },
+    {
+      title: "Douche",
+      emoji: "🚿",
+      description: "Fraîcheur à disposition",
+      details: "Douche disponible pour se rafraîchir pendant la soirée"
     }
   ],
 
   values: [
-    { text: "Entrée GRATUITE", icon: "🎁" },
-    { text: "900 m²", icon: "🏢" },
-    { text: "Ouvert 7j/7", icon: "📅" },
-    { text: "2 ambiances", icon: "🎭" },
-    { text: "Débutants bienvenus", icon: "👋" }
+    { text: "Loi du silence", icon: "🤫" },
+    { text: "Ambiance lounge", icon: "🎩" },
+    { text: "Sélection qualité", icon: "✨" },
+    { text: "Sans prise de tête", icon: "😎" },
+    { text: "Village Naturiste", icon: "🌴" }
   ],
 
   dressCode: {
-    ladies: "Tenue sexy conseillée • Robe ou jupe sexy/libertine OBLIGATOIRE • PANTALONS EXCLUS",
-    gentlemen: "Pantalon en toile ou jeans • Polo ou chemise OBLIGATOIRE • SHORTS INTERDITS",
-    spirit: "Courtoisie et respect sont essentiels pour garantir une ambiance agréable. Une hygiène personnelle soignée assure une expérience agréable pour tous. La direction se réserve le droit d'entrée et peut exclure toute personne au comportement inadapté."
+    ladies: "Tenue correcte exigée • Ambiance élégante",
+    gentlemen: "Tenue vestimentaire IMPECCABLE obligatoire • Sélection à l'entrée • Savoir-vivre libertin requis",
+    spirit: "L'Omerta applique une sélection stricte, notamment pour les hommes seuls. Une tenue impeccable et un savoir-vivre libertin certain sont indispensables. Respect et courtoisie garantissent une ambiance agréable pour tous."
   },
 
-  twoSpaces: {
-    title: "2 Salles • 2 Ambiances",
-    description: "Le S Club se distingue par son concept unique de deux espaces totalement différents mais complémentaires. Passez de l'ambiance festive de la discothèque à la détente zen du spa en quelques pas !",
-    spaces: [
+  omertaLaw: {
+    title: "La Loi du Silence",
+    description: "Le nom 'Omerta' fait référence à la loi du silence. C'est le principe fondateur de notre club : tout ce qui se passe à L'Omerta reste à L'Omerta. Discrétion absolue, confidentialité garantie, respect mutuel. Un lieu où vous pouvez être vous-même sans jugement, en toute sécurité.",
+    principles: [
       {
-        name: "Espace Discothèque",
-        icon: "💃",
-        surface: "450 m²",
-        description: "Piste de danse, cage, pole dance, coins câlins, cabines, glory holes, salles vidéo, billard"
+        icon: "🤫",
+        title: "Discrétion Absolue",
+        description: "Ce qui se passe ici ne sort pas d'ici. Confidentialité garantie pour tous."
       },
       {
-        name: "Espace Balnéo",
-        icon: "💦",
-        surface: "350 m²",
-        description: "3 spas, sauna infrarouge, grande piscine chauffée, douches à l'italienne dans une ambiance zen"
+        icon: "🛡️",
+        title: "Sécurité & Respect",
+        description: "Équipe professionnelle veillant au respect des règles et à la sécurité de tous."
+      },
+      {
+        icon: "🎭",
+        title: "Sans Jugement",
+        description: "Lieu pour être soi-même, librement, sans prise de tête ni jugement."
+      },
+      {
+        icon: "👔",
+        title: "Savoir-Vivre",
+        description: "Sélection à l'entrée pour garantir un savoir-vivre libertin de qualité."
       }
     ]
   },
 
-  freeEntry: {
-    title: "Entrée GRATUITE Permanente",
-    description: "Le S Club est le SEUL club libertin en France à proposer une entrée gratuite PERMANENTE pour les dames, les couples et les travestis, y compris le samedi soir ! Cette politique unique garantit une excellente fréquentation féminine et une ambiance équilibrée.",
-    conditions: [
+  loungeClub: {
+    title: "Bar Lounge & Club Libertin",
+    description: "L'Omerta se positionne comme un concept unique : à mi-chemin entre le bar lounge élégant et le club libertin sensuel. Un cadre soigné, des éclairages judicieusement pensés, une ambiance feutrée... Il suffit de quelques couples enthousiastes pour que la température monte !",
+    features: [
       {
-        category: "Dames seules",
-        price: "GRATUIT",
-        note: "En permanence (1 conso obligatoire)"
+        icon: "🎩",
+        title: "Ambiance Lounge",
+        description: "Éclairage tamisé, décoration soignée, atmosphère élégante et feutrée"
       },
       {
-        category: "Couples",
-        price: "GRATUIT",
-        note: "En permanence même samedi soir ! (1 conso/pers obligatoire)"
-      },
-      {
-        category: "Travestis",
-        price: "GRATUIT",
-        note: "En permanence (1 conso obligatoire)"
-      },
-      {
-        category: "Hommes seuls",
-        price: "Acceptés",
-        note: "Si élégants et respectueux des valeurs libertines (ratio strict)"
+        icon: "🔥",
+        title: "Sensualité",
+        description: "Quelques couples bien chauds et l'ambiance devient très hot rapidement"
       }
     ]
   },
 
   events: [
     {
-      title: "Vendredi - Soirée Débutants",
-      schedule: "Vendredi 21h - 03h/04h",
-      description: "Soirée spécialement dédiée aux libertins débutants",
-      atmosphere: "Soirée conseillée dès 20h pour s'initier en douceur au libertinage dans une ambiance bienveillante et conviviale"
+      title: "Vendredi & Samedi - Soirées Club",
+      schedule: "00h - 05h",
+      description: "Les grandes soirées de L'Omerta avec DJ et ambiance festive",
+      atmosphere: "Ambiance lounge et sensuelle, musique variée (hip-hop, RnB, latino, électro), shows à la barre"
     },
     {
-      title: "Samedi - Soirée Confirmés",
-      schedule: "Samedi 21h - 04h/05h",
-      description: "Soirée à thème pour libertins confirmés",
-      atmosphere: "Grande soirée festive avec buffet dînatoire de 20h à 22h et ambiance déchaînée jusqu'au petit matin"
+      title: "Dimanche - Soirée Saisonniers",
+      schedule: "00h - 05h (été)",
+      description: "Entrée GRATUITE pour tout le monde !",
+      atmosphere: "Tarifs réduits (consos 10€, bouteilles 100€), ambiance 100% festive, mix généraliste"
     },
     {
-      title: "Jeudi - Soirée Mixte",
-      schedule: "Jeudi 21h - 02h",
-      description: "Soirée Glory Hole et mixte",
-      atmosphere: "Ambiance décontractée pour se lâcher en milieu de semaine"
+      title: "Soirées Thématiques",
+      schedule: "Selon programmation",
+      description: "Électro-House avec DJ Steeve et autres DJ invités",
+      atmosphere: "Soirées spéciales avec thématiques musicales variées tout au long de la saison"
     },
     {
-      title: "Après-midis 7j/7",
-      schedule: "Lun-Sam 14h-18h / Dim 15h-19h",
-      description: "Ouvert tous les après-midis",
-      atmosphere: "Ambiance balnéothérapie, sauna et piscine pour se détendre en journée dans les 2 espaces"
+      title: "Shows & Performances",
+      schedule: "Selon l'ambiance",
+      description: "Performances à la barre de pole dance",
+      atmosphere: "Les coquines font leur show à la barre ou sur le bar, ambiance très hot garantie"
     }
   ],
 
   pricing: {
-    standard: [
-      { label: "Dames seules", price: "GRATUIT", note: "En permanence (1 conso obligatoire)" },
-      { label: "Couples", price: "GRATUIT", note: "Même samedi ! (1 conso/pers obligatoire)" },
-      { label: "Travestis", price: "GRATUIT", note: "En permanence (1 conso obligatoire)" },
-      { label: "Hommes seuls", price: "Variable", note: "Si élégants et respectueux (ratio strict)" }
+    weekendNights: [
+      { label: "Couple", price: "30€", note: "2 consommations incluses (alcool ou soft)" },
+      { label: "Homme seul", price: "50€", note: "2 consommations incluses • Sélection à l'entrée" },
+      { label: "Femme seule", price: "GRATUIT", note: "Toute la nuit" }
     ],
-    includes: "Accès aux 2 espaces (discothèque 450m² + balnéo 350m²) • Buffet dînatoire week-end 20h-22h • Toutes cabines équipées (préservatifs, gel, spray) • Parking immense • Camping-cars acceptés"
+    sundaySaisonniers: [
+      { label: "Entrée", price: "GRATUIT", note: "Pour tout le monde" },
+      { label: "Consommation", price: "10€", note: "Au lieu de 12€" },
+      { label: "Bouteille", price: "100€", note: "Au lieu de 120€" }
+    ],
+    includes: "Bar aux prix doux • Climatisation • Ambiance lounge élégante • DJ résident • Sécurité professionnelle"
   },
 
   contact: {
     address: {
-      street: "Plaine du Bois Long, RD 612",
-      city: "81120 Lombers",
-      region: "Tarn - Midi-Pyrénées",
-      access: "À 15 km d'Albi, 3 km de Réalmont"
+      street: "6 Avenue Amphitrite",
+      city: "Résidence Port Ambonne, 34300 Cap d'Agde",
+      region: "Hérault - Occitanie",
+      access: "Village Naturiste du Cap d'Agde"
     },
-    phone: "07 69 72 95 37",
-    email: "philippenotario@yahoo.fr",
-    website: "www.sclub81.fr",
+    phone: "07 83 62 38 80",
+    email: "",
+    website: "",
+    social: "@lomertaclub_agde (Instagram)",
     hours: [
-      { day: "Lundi - Samedi", time: "14h - 18h (Après-midi)" },
-      { day: "Dimanche", time: "15h - 19h (Après-midi)" },
-      { day: "Jeudi soir", time: "21h - 02h (Glory Hole/Mixte)" },
-      { day: "Vendredi soir", time: "21h - 03h/04h (Débutants)" },
-      { day: "Samedi soir", time: "21h - 04h/05h (Confirmés - Thème)" }
+      { day: "Mai à Septembre", time: "Tous les soirs 00h - 05h" },
+      { day: "Hors saison", time: "Vendredi, Samedi, Dimanche 00h - 05h" },
+      { day: "Hiver", time: "Vendredi & Samedi 00h - 05h + Fêtes" }
     ],
-    parking: "Parking privé immense • Accès camping-caristes • Arrêt de bus à 50m"
+    parking: "Village Naturiste - Port Ambonne"
   },
 
   highlights: [
-    "ENTRÉE GRATUITE PERMANENTE dames, couples, travestis (UNIQUE EN FRANCE !)",
-    "900 m² répartis en 2 espaces distincts",
-    "Espace Discothèque 450 m²",
-    "Espace Balnéo 350 m²",
-    "Ouvert 7 jours sur 7",
-    "3 spas dernière génération",
-    "Sauna infrarouge unique",
-    "Grande piscine extérieure chauffée",
-    "Immense salle BDSM",
-    "Fauteuil Tantra très apprécié",
-    "Bar avec licence d'alcool",
-    "Grande piste de danse",
-    "Cage avec miroirs",
-    "Barres de pole dance",
-    "Nombreuses cabines ouvertes/fermées",
-    "Cabines pluralité",
-    "Glory hole + glory hole féminin",
-    "Labyrinthe sombre",
-    "2 salles vidéo X",
-    "Billard",
-    "Salons détente",
-    "Terrasse extérieure avec jardin arboré",
-    "Buffet dînatoire week-end (20h-22h)",
-    "Toutes cabines équipées (préservatifs, gel, spray)",
-    "Douches à l'italienne",
-    "Vestiaires sécurisés",
-    "Fumoir intérieur",
-    "Parking immense",
-    "Camping-cars acceptés",
-    "Arrêt de bus à 50m",
-    "Espaces VIP réservables",
-    "Libertins débutants bienvenus",
-    "Soirée vendredi dédiée débutants",
-    "Ratio strict 1 homme/3 couples",
-    "Toutes sexualités bienvenues",
-    "Convivialité et respect",
-    "Hygiène irréprochable",
-    "Accueil chaleureux de Philippe",
-    "Meilleure note région Midi-Pyrénées"
+    "À mi-chemin entre bar lounge et club libertin",
+    "La loi du silence - Omerta",
+    "Cadre élégant et soigné",
+    "Éclairage judicieusement tamisé",
+    "Entièrement climatisé",
+    "Ambiance lounge et classe",
+    "DJ résident avec mix généraliste",
+    "Hip-Hop, RnB, Latino, Reggaeton, Électro",
+    "Barre de pole dance pour shows",
+    "Coin câlin lit 4 personnes",
+    "Douche disponible",
+    "Sélection stricte à l'entrée",
+    "Savoir-vivre libertin requis",
+    "Équipe professionnelle (Morgan & team)",
+    "Accueil chaleureux et bienveillant",
+    "Sécurité et respect garantis",
+    "Sans prise de tête ni BCBG",
+    "Public branché et sans jugement",
+    "Femmes seules gratuites",
+    "Dimanche : soirée saisonniers GRATUITE",
+    "Bar aux prix doux",
+    "Village Naturiste Cap d'Agde",
+    "Un des clubs appréciés du Cap",
+    "Petit mais convivial",
+    "Ambiance sensuelle garantie",
+    "Shows à la barre/sur le bar",
+    "Instagram très actif",
+    "Saison mai à septembre",
+    "Ouvert jusqu'à 5h du matin",
+    "Discrétion absolue"
   ],
 
   features: [
-    "Disco 450m²",
-    "Balnéo 350m²",
-    "3 Spas",
-    "Sauna infrarouge",
-    "Piscine chauffée",
-    "Salle BDSM",
-    "Fauteuil Tantra",
-    "Cage & miroirs",
-    "Pole dance",
-    "Cabines multiples",
-    "Glory holes",
-    "Labyrinthe",
-    "2 salles vidéo X",
-    "Billard",
-    "Bar licence 4",
-    "Terrasse jardin",
-    "Buffet week-end",
-    "Parking immense"
+    "Bar lounge",
+    "Piste de danse",
+    "DJ résident",
+    "Barre pole dance",
+    "Coin câlin",
+    "Douche",
+    "Climatisation",
+    "Éclairage tamisé",
+    "Sélection entrée",
+    "Sécurité pro"
   ],
 
-  rules: {
-    title: "Nos Règles pour une Ambiance Parfaite",
-    description: "Le respect mutuel et la courtoisie sont essentiels au S Club. Voici nos règles pour garantir une expérience agréable à tous.",
-    rules: [
+  selectionPolicy: {
+    title: "Sélection à l'Entrée",
+    description: "L'Omerta applique une politique de sélection pour garantir une clientèle de qualité et maintenir l'ambiance élégante du club. Cette sélection est particulièrement stricte pour les hommes seuls.",
+    requirements: [
       {
-        icon: "🙏",
-        title: "Respect & Consentement",
-        description: "Le respect de chacun et le consentement sont sacrés. Tout comportement inadapté entraînera une exclusion."
+        category: "Hommes seuls",
+        requirements: [
+          "Tenue vestimentaire IMPECCABLE",
+          "Savoir-vivre libertin certain",
+          "Respect et courtoisie",
+          "Sélection à l'entrée par l'équipe"
+        ]
       },
       {
-        icon: "🧼",
-        title: "Hygiène Impeccable",
-        description: "Une hygiène personnelle soignée est exigée pour assurer une expérience agréable à tous."
+        category: "Couples",
+        requirements: [
+          "Tenue correcte exigée",
+          "Respect mutuel",
+          "Ambiance conviviale"
+        ]
       },
       {
-        icon: "👥",
-        title: "Ratio Strict",
-        description: "Un homme seul maximum pour trois couples présents afin de garantir une ambiance équilibrée."
-      },
-      {
-        icon: "📵",
-        title: "Pas de Portable",
-        description: "Les portables sont strictement interdits à l'intérieur de l'établissement en soirée."
-      },
-      {
-        icon: "👔",
-        title: "Dress Code",
-        description: "Dames : robe/jupe sexy (pantalons exclus). Messieurs : pantalon + polo/chemise (shorts interdits)."
-      },
-      {
-        icon: "👋",
-        title: "Débutants Bienvenus",
-        description: "Contrairement à d'autres clubs, nous accueillons et accompagnons les débutants avec bienveillance."
+        category: "Femmes seules",
+        requirements: [
+          "Bienvenues",
+          "Entrée gratuite",
+          "Respect garanti"
+        ]
       }
     ]
   },
 
   strategy: {
     goal:
-      "Mettre en avant le concept unique de l'entrée GRATUITE permanente (unique en France), les 2 espaces distincts (disco 450m² + balnéo 350m²), l'accueil des débutants, et la philosophie Liberté-Respect-Consentement.",
+      "Mettre en avant le concept unique 'bar lounge + club libertin', la loi du silence (Omerta), l'ambiance élégante et tamisée, la sélection qualité, et le cadre intimiste au cœur du Village Naturiste du Cap d'Agde.",
     explanation:
-      "Une présentation qui valorise l'exceptionnelle gratuité permanente, le format 2-en-1 avec deux ambiances totalement différentes, la surface généreuse de 900m², les équipements uniques (sauna infrarouge, 3 spas, fauteuil Tantra), et l'esprit accueillant notamment pour les débutants.",
+      "Une présentation qui valorise le positionnement hybride lounge/libertin, l'importance de la discrétion absolue (Omerta), la qualité de la sélection et du savoir-vivre, l'ambiance sensuelle sans prise de tête, et l'accueil professionnel de l'équipe (Morgan notamment).",
   },
 
   disclaimer:
-    "Maquette illustrative non contractuelle, destinée à présenter une version moderne du site du S Club 81.",
+    "Maquette illustrative non contractuelle, destinée à présenter une version moderne du site de L'Omerta Club.",
 };
