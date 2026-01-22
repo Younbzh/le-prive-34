@@ -1,281 +1,302 @@
-// 📁 src/config/siteConfig.ts - L'OMERTA CLUB CAP D'AGDE
+// 📁 src/config/siteConfig.ts - LE PRIVÉ 34 FRONTIGNAN
 export const siteConfig = {
-  clubName: "L'Omerta Club",
-  city: "Cap d'Agde",
-  positioning: "Bar Lounge & Club Libertin • La loi du silence • Ambiance élégante",
+  clubName: "Le Privé 34",
+  city: "Frontignan - Montpellier",
+  positioning: "Club Sauna Libertin BDSM 100% Privé • Temple de l'érotisme • Sans jugement ni tabous",
   accentMode: "dark" as "dark" | "light",
 
   tone: {
     keywords: [
-      "élégant",
-      "discret",
-      "classe",
-      "lounge",
+      "BDSM",
+      "sensuel",
+      "glamour",
       "festif",
-      "sans prise de tête",
-      "sensuel"
+      "sans tabous",
+      "érotisme",
+      "shibari"
     ],
     promise:
-      "À mi-chemin entre le bar lounge et le club libertin, L'Omerta offre un cadre élégant et tamisé, judicieusement éclairé et entièrement climatisé. Un lieu où il suffit de quelques couples enthousiastes pour que l'atmosphère devienne très sensuelle. Pour respecter la loi du silence, tout ce qui se passe à L'Omerta reste à L'Omerta. Discrétion, respect et savoir-vivre libertin sont les maîtres-mots.",
+      "Temple de l'érotisme et du plaisir, Le Privé 34 est un espace hors du temps où vous passerez d'excellents moments de fête, de sexe et de glamour en toute sensualité. Sans jugement ni tabous, laissez libre cours à vos fantasmes dans notre club sauna libertin BDSM 100% privé. Spécialiste des pratiques BDSM et Shibari, avec un espace balnéo zen et des soirées thématiques uniques.",
   },
 
   hero: {
-    title: "L'Omerta Club",
-    subtitle: "Bar Lounge & Club Libertin au Cap d'Agde",
-    tagline: "\"La loi du silence - Ce qui se passe ici reste ici\"",
-    description: "Ambiance lounge élégante • Cadre tamisé • Respect et discrétion absolus",
-    cta: "Découvrir L'Omerta"
+    title: "Le Privé 34",
+    subtitle: "Club Sauna Libertin BDSM - Frontignan",
+    tagline: "\"Un espace hors du temps - Sans jugement ni tabous\"",
+    description: "DE LA FÊTE • DU SEXE • DU GLAMOUR • DE LA SENSUALITÉ",
+    cta: "Découvrir Le Privé 34"
   },
 
   audience: {
-    primary: "Couples",
-    secondary: "Femmes et hommes seuls",
-    tertiary: "Public branché sans prise de tête",
-    philosophy: "L'Omerta accueille couples, femmes seules et hommes seuls (sélection à l'entrée). Une ambiance lounge et classe, sans prise de tête ni jugement, où le respect et le savoir-vivre libertin sont essentiels. Un lieu pour être soi-même en toute discrétion, où la loi du silence garantit que tout ce qui s'y passe reste confidentiel."
+    primary: "Couples et solo",
+    secondary: "Toutes orientations",
+    tertiary: "Trans et Trav bienvenus (mercredi PM)",
+    philosophy: "Le Privé 34 accepte toutes personnes, quelles que soient ses orientations sexuelles. Temple de l'érotisme dans une ambiance chaleureuse et assurément libertine, où vous pouvez être vous-même sans jugement ni tabous. Clientèle bien triée avec des vrais libertins respectueux."
   },
 
   spaces: [
     {
-      title: "Bar Lounge",
-      emoji: "🍸",
-      description: "Au cœur du club",
-      details: "Bar central avec ambiance lounge élégante, éclairage tamisé et atmosphère feutrée. Bar aux prix doux toute la nuit."
+      title: "Espace BDSM",
+      emoji: "⛓️",
+      description: "Temple du SM et bondage",
+      details: "Accessible mer/ven/sam sur réservation. Équipements latex, vinyle, cuir. Shibari et démonstrations professionnelles."
     },
     {
-      title: "Piste de Danse",
-      emoji: "💃",
-      description: "Espace sympathique et convivial",
-      details: "Piste de danse avec DJ résident diffusant une musique festive : hip-hop, RnB, latino, reggaeton, électro"
+      title: "Sauna",
+      emoji: "🔥",
+      description: "Chaleur et détente",
+      details: "Sauna traditionnel pour vous détendre et vous réchauffer dans une ambiance zen"
     },
     {
-      title: "Barre de Pole Dance",
-      emoji: "🎭",
-      description: "Pour les shows sensuels",
-      details: "Barre sur le bar pour des performances et shows qui enflamment l'atmosphère"
+      title: "2 Jacuzzis",
+      emoji: "💦",
+      description: "Bains bouillonnants sensuels",
+      details: "Deux jacuzzis pour des moments de détente et de complicité dans l'espace balnéo"
     },
     {
-      title: "Coin Câlin",
+      title: "Table de Massage",
+      emoji: "💆",
+      description: "Massages sensuels",
+      details: "Table professionnelle avec huiles sensuelles pour des massages relaxants ou coquins"
+    },
+    {
+      title: "Coins Câlins 'Le Zen'",
       emoji: "💋",
-      description: "Espace intime",
-      details: "Lit de 4 personnes (capacité 8) dans un espace confortable, safe et sans jugement"
+      description: "Espaces intimité multiples",
+      details: "Plusieurs salons câlins pour vos moments de plaisir en toute intimité"
     },
     {
-      title: "Climatisation",
-      emoji: "❄️",
-      description: "Confort optimal",
-      details: "Club entièrement climatisé pour votre confort, même en plein été méditerranéen"
+      title: "Espaces Extérieurs",
+      emoji: "🌳",
+      description: "Coquineries en plein air",
+      details: "Extérieurs sympas pour des moments coquins en toute discrétion"
     },
     {
-      title: "Douche",
-      emoji: "🚿",
-      description: "Fraîcheur à disposition",
-      details: "Douche disponible pour se rafraîchir pendant la soirée"
+      title: "Espace Détente",
+      emoji: "🛋️",
+      description: "Zone de relaxation",
+      details: "Espace zen pour se reposer et discuter entre deux sessions"
+    },
+    {
+      title: "Institut Beauté",
+      emoji: "✨",
+      description: "Beauté Zen Le Privé 34",
+      details: "Massages, épilation, soins beauté professionnels (lun-ven 10h-19h)"
     }
   ],
 
   values: [
-    { text: "Loi du silence", icon: "🤫" },
-    { text: "Ambiance lounge", icon: "🎩" },
-    { text: "Sélection qualité", icon: "✨" },
-    { text: "Sans prise de tête", icon: "😎" },
-    { text: "Village Naturiste", icon: "🌴" }
+    { text: "BDSM 100%", icon: "⛓️" },
+    { text: "Shibari Pro", icon: "🪢" },
+    { text: "Sans tabous", icon: "🔥" },
+    { text: "Institut beauté", icon: "✨" },
+    { text: "Privatisation", icon: "🎭" }
   ],
 
-  dressCode: {
-    ladies: "Tenue correcte exigée • Ambiance élégante",
-    gentlemen: "Tenue vestimentaire IMPECCABLE obligatoire • Sélection à l'entrée • Savoir-vivre libertin requis",
-    spirit: "L'Omerta applique une sélection stricte, notamment pour les hommes seuls. Une tenue impeccable et un savoir-vivre libertin certain sont indispensables. Respect et courtoisie garantissent une ambiance agréable pour tous."
-  },
-
-  omertaLaw: {
-    title: "La Loi du Silence",
-    description: "Le nom 'Omerta' fait référence à la loi du silence. C'est le principe fondateur de notre club : tout ce qui se passe à L'Omerta reste à L'Omerta. Discrétion absolue, confidentialité garantie, respect mutuel. Un lieu où vous pouvez être vous-même sans jugement, en toute sécurité.",
-    principles: [
-      {
-        icon: "🤫",
-        title: "Discrétion Absolue",
-        description: "Ce qui se passe ici ne sort pas d'ici. Confidentialité garantie pour tous."
-      },
-      {
-        icon: "🛡️",
-        title: "Sécurité & Respect",
-        description: "Équipe professionnelle veillant au respect des règles et à la sécurité de tous."
-      },
-      {
-        icon: "🎭",
-        title: "Sans Jugement",
-        description: "Lieu pour être soi-même, librement, sans prise de tête ni jugement."
-      },
-      {
-        icon: "👔",
-        title: "Savoir-Vivre",
-        description: "Sélection à l'entrée pour garantir un savoir-vivre libertin de qualité."
-      }
-    ]
-  },
-
-  loungeClub: {
-    title: "Bar Lounge & Club Libertin",
-    description: "L'Omerta se positionne comme un concept unique : à mi-chemin entre le bar lounge élégant et le club libertin sensuel. Un cadre soigné, des éclairages judicieusement pensés, une ambiance feutrée... Il suffit de quelques couples enthousiastes pour que la température monte !",
+  bdsmSpecialty: {
+    title: "Spécialiste BDSM & Shibari",
+    description: "Le Privé 34 est reconnu comme l'un des rares clubs 100% BDSM de la région. Notre espace dédié est accessible les mercredi, vendredi et samedi sur réservation, avec tous les équipements nécessaires pour explorer vos fantasmes SM en toute sécurité.",
     features: [
       {
-        icon: "🎩",
-        title: "Ambiance Lounge",
-        description: "Éclairage tamisé, décoration soignée, atmosphère élégante et feutrée"
+        icon: "⛓️",
+        title: "Espace BDSM Complet",
+        description: "Équipements latex, vinyle, cuir et tous accessoires SM professionnels"
       },
       {
-        icon: "🔥",
-        title: "Sensualité",
-        description: "Quelques couples bien chauds et l'ambiance devient très hot rapidement"
+        icon: "🪢",
+        title: "Shibari & Bondage",
+        description: "Démonstrations par The Ropes Dudes, Rope Camp et ateliers réguliers"
+      },
+      {
+        icon: "👑",
+        title: "Soirées avec Dame Dally",
+        description: "Soirées BDSM animées par Dame Dally et son professeur de Shibari"
+      },
+      {
+        icon: "🎓",
+        title: "SM pour Initiés",
+        description: "Soirées thématiques pour découvrir ou approfondir vos pratiques BDSM"
       }
     ]
+  },
+
+  services: {
+    title: "Nos Services Uniques",
+    description: "Le Privé 34 se distingue par ses services complémentaires qui font de votre visite une expérience complète et raffinée.",
+    offerings: [
+      {
+        name: "Beauté Zen",
+        icon: "💆",
+        description: "Institut de beauté intégré : massages, épilation, soins esthétiques",
+        hours: "Lun-Ven 10h-19h"
+      },
+      {
+        name: "Privatisation",
+        icon: "🎭",
+        description: "Privatisation complète ou partielle sur devis pour vos événements privés",
+        hours: "Sur réservation"
+      },
+      {
+        name: "Espace Balnéo 'Le Zen'",
+        icon: "🧖",
+        description: "Sauna, 2 jacuzzis, table massage, huiles sensuelles, coins câlins",
+        hours: "Selon horaires club"
+      }
+    ]
+  },
+
+  dressCode: {
+    ladies: "Tenue sexy et glamour appréciée",
+    gentlemen: "Tenue correcte • Respect des codes libertins",
+    spirit: "Ambiance glamour et sensuelle. Pour les soirées BDSM : latex, vinyle, cuir encouragés. Clientèle bien triée avec des vrais libertins respectueux. Sans jugement ni tabous."
   },
 
   events: [
     {
-      title: "Vendredi & Samedi - Soirées Club",
-      schedule: "00h - 05h",
-      description: "Les grandes soirées de L'Omerta avec DJ et ambiance festive",
-      atmosphere: "Ambiance lounge et sensuelle, musique variée (hip-hop, RnB, latino, électro), shows à la barre"
+      title: "Soirées BDSM avec Dame Dally",
+      schedule: "Mer/Ven/Sam (sur réservation)",
+      description: "Soirées SM animées par Dame Dally",
+      atmosphere: "Démonstrations Shibari par The Ropes Dudes, espace BDSM complet avec tous équipements (latex, vinyle, cuir)"
     },
     {
-      title: "Dimanche - Soirée Saisonniers",
-      schedule: "00h - 05h (été)",
-      description: "Entrée GRATUITE pour tout le monde !",
-      atmosphere: "Tarifs réduits (consos 10€, bouteilles 100€), ambiance 100% festive, mix généraliste"
+      title: "Gang-Bang & Pluralités",
+      schedule: "Selon programmation",
+      description: "Soirées pluralité avec stars invitées",
+      atmosphere: "Gang-Bang avec Lolita, Pluralité Eva (Miss Eva Choc), Pluralité Fanny, Séverine Plura. Ambiance festive et débridée"
+    },
+    {
+      title: "Mardis Trios",
+      schedule: "Mardi soir",
+      description: "Soirées dédiées aux trios",
+      atmosphere: "Exploration à trois dans une ambiance conviviale et respectueuse"
+    },
+    {
+      title: "Mercredi Trans & Trav",
+      schedule: "Mercredi PM (sur réservation)",
+      description: "Après-midi dédié aux Trans et Trav",
+      atmosphere: "Espace sécurisant et bienveillant pour la communauté Trans/Trav"
+    },
+    {
+      title: "Jeudis Luxure",
+      schedule: "Jeudi soir",
+      description: "Soirées libertines glamour",
+      atmosphere: "Fête, sexe et sensualité dans une ambiance chic"
+    },
+    {
+      title: "Rope Camp & Shibari",
+      schedule: "Événements spéciaux",
+      description: "Ateliers et camps de bondage japonais",
+      atmosphere: "Initiations et perfectionnement Shibari avec professionnels"
     },
     {
       title: "Soirées Thématiques",
       schedule: "Selon programmation",
-      description: "Électro-House avec DJ Steeve et autres DJ invités",
-      atmosphere: "Soirées spéciales avec thématiques musicales variées tout au long de la saison"
+      description: "Prisonniers Viet Cong, Blackout, Mixte, Open",
+      atmosphere: "Thèmes variés pour renouveler l'expérience. Consultez l'agenda en ligne"
     },
     {
-      title: "Shows & Performances",
-      schedule: "Selon l'ambiance",
-      description: "Performances à la barre de pole dance",
-      atmosphere: "Les coquines font leur show à la barre ou sur le bar, ambiance très hot garantie"
+      title: "Soirées Privées",
+      schedule: "Sur invitation uniquement",
+      description: "Événements exclusifs privés",
+      atmosphere: "Moments d'exception dans une ambiance sélectionnée"
     }
   ],
 
   pricing: {
-    weekendNights: [
-      { label: "Couple", price: "30€", note: "2 consommations incluses (alcool ou soft)" },
-      { label: "Homme seul", price: "50€", note: "2 consommations incluses • Sélection à l'entrée" },
-      { label: "Femme seule", price: "GRATUIT", note: "Toute la nuit" }
-    ],
-    sundaySaisonniers: [
-      { label: "Entrée", price: "GRATUIT", note: "Pour tout le monde" },
-      { label: "Consommation", price: "10€", note: "Au lieu de 12€" },
-      { label: "Bouteille", price: "100€", note: "Au lieu de 120€" }
-    ],
-    includes: "Bar aux prix doux • Climatisation • Ambiance lounge élégante • DJ résident • Sécurité professionnelle"
+    note: "Consultez notre agenda en ligne pour les tarifs selon les soirées",
+    includes: "Accès espace balnéo 'Le Zen' (sauna, 2 jacuzzis, table massage) • Coins câlins • Espace BDSM selon soirées • Ambiance glamour",
+    privatisation: "Devis sur demande pour privatisation complète ou partielle"
   },
 
   contact: {
     address: {
-      street: "6 Avenue Amphitrite",
-      city: "Résidence Port Ambonne, 34300 Cap d'Agde",
+      street: "8 Avenue de la Bordelaise",
+      city: "34110 Frontignan",
       region: "Hérault - Occitanie",
-      access: "Village Naturiste du Cap d'Agde"
+      access: "Proche Montpellier et Sète"
     },
-    phone: "07 83 62 38 80",
+    phone: "06 18 15 78 50",
     email: "",
-    website: "",
-    social: "@lomertaclub_agde (Instagram)",
+    website: "www.leprive34.com",
+    social: "Facebook: /leprive34",
+    coordinates: "Latitude: 43.42387 | Longitude: 3.714893",
+    beautyInstitute: "Beauté Zen Le Privé 34 : Lun-Ven 10h-19h",
     hours: [
-      { day: "Mai à Septembre", time: "Tous les soirs 00h - 05h" },
-      { day: "Hors saison", time: "Vendredi, Samedi, Dimanche 00h - 05h" },
-      { day: "Hiver", time: "Vendredi & Samedi 00h - 05h + Fêtes" }
-    ],
-    parking: "Village Naturiste - Port Ambonne"
+      { day: "Consultez l'agenda", time: "en ligne sur www.leprive34.com" },
+      { day: "Institut Beauté Zen", time: "Lun-Ven 10h-19h" },
+      { day: "Réservations", time: "06 18 15 78 50" }
+    ]
   },
 
   highlights: [
-    "À mi-chemin entre bar lounge et club libertin",
-    "La loi du silence - Omerta",
-    "Cadre élégant et soigné",
-    "Éclairage judicieusement tamisé",
-    "Entièrement climatisé",
-    "Ambiance lounge et classe",
-    "DJ résident avec mix généraliste",
-    "Hip-Hop, RnB, Latino, Reggaeton, Électro",
-    "Barre de pole dance pour shows",
-    "Coin câlin lit 4 personnes",
-    "Douche disponible",
-    "Sélection stricte à l'entrée",
-    "Savoir-vivre libertin requis",
-    "Équipe professionnelle (Morgan & team)",
-    "Accueil chaleureux et bienveillant",
-    "Sécurité et respect garantis",
-    "Sans prise de tête ni BCBG",
-    "Public branché et sans jugement",
-    "Femmes seules gratuites",
-    "Dimanche : soirée saisonniers GRATUITE",
-    "Bar aux prix doux",
-    "Village Naturiste Cap d'Agde",
-    "Un des clubs appréciés du Cap",
-    "Petit mais convivial",
-    "Ambiance sensuelle garantie",
-    "Shows à la barre/sur le bar",
-    "Instagram très actif",
-    "Saison mai à septembre",
-    "Ouvert jusqu'à 5h du matin",
-    "Discrétion absolue"
+    "Club sauna libertin BDSM 100% privé",
+    "Temple de l'érotisme et du plaisir",
+    "Spécialiste BDSM reconnu de la région",
+    "Espace BDSM complet (mer/ven/sam)",
+    "Équipements latex, vinyle, cuir",
+    "Shibari professionnel",
+    "Démonstrations The Ropes Dudes",
+    "Soirées avec Dame Dally",
+    "Rope Camp et ateliers",
+    "SM pour initiés",
+    "Gang-Bang réguliers",
+    "Pluralités avec stars (Eva, Fanny, Séverine)",
+    "Sauna + 2 jacuzzis",
+    "Table de massage",
+    "Huiles sensuelles",
+    "Coins câlins 'Le Zen'",
+    "Espaces extérieurs",
+    "Institut beauté intégré (Beauté Zen)",
+    "Massages et épilation",
+    "Privatisation sur devis",
+    "Mercredi Trans/Trav",
+    "Toutes orientations acceptées",
+    "Soirées thématiques variées",
+    "Agenda en ligne",
+    "Association Loi 1901",
+    "Ambiance sans jugement ni tabous",
+    "Clientèle bien triée",
+    "Hygiène impeccable",
+    "Gérants attentifs",
+    "Partenaires BDSM.FR et Wyylde",
+    "Événements sur Billetweb",
+    "Soirées privées sur invitation",
+    "Fête, sexe, glamour, sensualité"
   ],
 
   features: [
-    "Bar lounge",
-    "Piste de danse",
-    "DJ résident",
-    "Barre pole dance",
-    "Coin câlin",
-    "Douche",
-    "Climatisation",
-    "Éclairage tamisé",
-    "Sélection entrée",
-    "Sécurité pro"
+    "BDSM 100%",
+    "Shibari",
+    "Sauna",
+    "2 Jacuzzis",
+    "Massage",
+    "Beauté",
+    "Privatisation",
+    "Trans/Trav",
+    "Gang-Bang",
+    "Pluralités"
   ],
 
-  selectionPolicy: {
-    title: "Sélection à l'Entrée",
-    description: "L'Omerta applique une politique de sélection pour garantir une clientèle de qualité et maintenir l'ambiance élégante du club. Cette sélection est particulièrement stricte pour les hommes seuls.",
-    requirements: [
-      {
-        category: "Hommes seuls",
-        requirements: [
-          "Tenue vestimentaire IMPECCABLE",
-          "Savoir-vivre libertin certain",
-          "Respect et courtoisie",
-          "Sélection à l'entrée par l'équipe"
-        ]
-      },
-      {
-        category: "Couples",
-        requirements: [
-          "Tenue correcte exigée",
-          "Respect mutuel",
-          "Ambiance conviviale"
-        ]
-      },
-      {
-        category: "Femmes seules",
-        requirements: [
-          "Bienvenues",
-          "Entrée gratuite",
-          "Respect garanti"
-        ]
-      }
+  charte: {
+    title: "Notre Charte",
+    description: "Le Privé 34 fonctionne selon une charte de respect mutuel et de consentement. Notre équipe veille au bien-être de tous les clients pour garantir une ambiance saine et respectueuse.",
+    principles: [
+      "Respect absolu du consentement",
+      "Clientèle bien triée et respectueuse",
+      "Hygiène impeccable des installations",
+      "Sans jugement ni tabous",
+      "Toutes orientations acceptées",
+      "Discrétion garantie"
     ]
   },
 
   strategy: {
     goal:
-      "Mettre en avant le concept unique 'bar lounge + club libertin', la loi du silence (Omerta), l'ambiance élégante et tamisée, la sélection qualité, et le cadre intimiste au cœur du Village Naturiste du Cap d'Agde.",
+      "Mettre en avant la spécialisation BDSM 100%, le Shibari professionnel, l'institut beauté intégré (Beauté Zen), les soirées pluralités avec stars, la privatisation possible et l'ambiance glamour 'Fête-Sexe-Glamour-Sensualité' sans jugement ni tabous.",
     explanation:
-      "Une présentation qui valorise le positionnement hybride lounge/libertin, l'importance de la discrétion absolue (Omerta), la qualité de la sélection et du savoir-vivre, l'ambiance sensuelle sans prise de tête, et l'accueil professionnel de l'équipe (Morgan notamment).",
+      "Une présentation qui valorise le positionnement unique de club 100% BDSM avec Shibari professionnel (The Ropes Dudes, Dame Dally), l'espace balnéo zen, les services complémentaires (institut beauté, privatisation), l'inclusivité totale (toutes orientations, mercredi Trans/Trav), et les soirées thématiques uniques (pluralités stars, gang-bang, rope camp).",
   },
 
   disclaimer:
-    "Maquette illustrative non contractuelle, destinée à présenter une version moderne du site de L'Omerta Club.",
+    "Maquette illustrative non contractuelle, destinée à présenter une version moderne du site du Privé 34.",
 };
